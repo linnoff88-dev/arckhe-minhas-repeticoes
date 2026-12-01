@@ -462,7 +462,7 @@ def escreve(res: dict, saida: Path, dias: int):
     pct = N["pct_repeticao"]
     h = f"""<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Minhas repetições</title><style>
-:root{{--f:#0c0c10;--c:#16161d;--t:#f4f4f5;--m:#a1a1aa;--a:#FACC15}}
+:root{{--f:#0a0a14;--c:#16161d;--t:#f4f4f5;--m:#a1a1aa;--a:#FACC15}}
 body{{margin:0;background:var(--f);color:var(--t);font:16px/1.5 system-ui,sans-serif}}
 main{{max-width:900px;margin:auto;padding:24px 16px}} h1,h2{{font-family:Sora,system-ui}} h1{{font-size:28px}}
 .k{{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}}

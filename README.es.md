@@ -1,10 +1,10 @@
 # Minhas repetições
 
-[![Minhas repetições](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Minhas repetições](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Minhas repetições](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Minhas repetições](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/es/)
 
 🎬 Video: https://www.youtube.com/watch?v=3aanGE9Jpz8 · Short: https://youtube.com/shorts/cEHKKEnX4GU
 
@@ -17,7 +17,7 @@ Se ejecuta en tu máquina, solo con Python 3 (biblioteca estándar). No llama a 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/es/**
 
 ## Por qué
 
@@ -27,7 +27,7 @@ No te das cuenta de lo que repites porque cada vez parece la primera. En una má
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/minhas-repeticoes && cd minhas-repeticoes` | 🧠 tú |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-minhas-repeticoes && cd minhas-repeticoes` | 🧠 tú |
 | 2 | Comprobar que funciona | `python3 -m unittest discover -s testes` (15 pruebas, datos inventados) | ⚙️ script |
 | 3 | Leer tu historial | `python3 repeticoes.py` (predeterminado: 30 días, `~/.claude/projects` y `~/.codex/sessions`) | ⚙️ script |
 | 4 | Ver el informe | abrir `relatorio/relatorio.html` en el navegador | 🧠 tú |

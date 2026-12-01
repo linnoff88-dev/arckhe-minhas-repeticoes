@@ -1,10 +1,10 @@
 # Minhas repetições
 
-[![Minhas repetições](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Minhas repetições](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Minhas repetições](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Minhas repetições](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/en/)
 
 🎬 Video: https://www.youtube.com/watch?v=3aanGE9Jpz8 · Short: https://youtube.com/shorts/cEHKKEnX4GU
 
@@ -17,7 +17,7 @@ Runs on your machine, using only Python 3 (standard library). It doesn’t call 
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/en/**
 
 ## Why
 
@@ -29,7 +29,7 @@ typed requests, 12.6% repeated**, and the most common one, “what’s the statu
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/minhas-repeticoes && cd minhas-repeticoes` | 🧠 you |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-minhas-repeticoes && cd minhas-repeticoes` | 🧠 you |
 | 2 | Check that it runs | `python3 -m unittest discover -s testes` (15 tests, made-up data) | ⚙️ script |
 | 3 | Read your history | `python3 repeticoes.py` (default: 30 days, `~/.claude/projects` and `~/.codex/sessions`) | ⚙️ script |
 | 4 | View the report | Open `relatorio/relatorio.html` in your browser | 🧠 you |
