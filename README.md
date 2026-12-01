@@ -1,8 +1,8 @@
 ï»¿# minhas repetiêÂ§êÂµes
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -42,7 +42,7 @@ fizeram 13.505 turnos, quase 6 para cada pedido digitado. Esses nêÂºmeros e
 | 3 | Ler o seu histêÂ³rico | `python3 repeticoes.py` (padrêÂ£o: 30 dias, `~/.claude/projects` e `~/.codex/sessions`) | ê¢Å¡â¢ê¯Â¸Â script |
 | 4 | Ver o relatêÂ³rio | abrir `relatorio/relatorio.html` no navegador | ê°Å¸Â§Â  vocêÂª |
 | 5 | Ligar os atalhos | copiar `relatorio/atalhos-espanso.yml` para a pasta `match` do Espanso (Linux `~/.config/espanso/match/`, Mac `~/Library/Application Support/espanso/match/`) ou colar do `atalhos.md` no seu expansor | ê°Å¸Â§Â  vocêÂª |
-| 6 | Virar skill o que tem passos | revisar `relatorio/skills-rascunho/<nome>/SKILL.md`, escrever os passos e mover para `~/.claude/skills/`. Para o agente fazer com vocêÂª: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/minhas-repeticoes/` | ê°Å¸Â§Â  vocêÂª (ou ê°Å¸Â¤â o agente, com a skill do kit) |
+| 6 | Virar skill o que tem passos | revisar `relatorio/skills-rascunho/<nome>/SKILL.md`, escrever os passos e mover para `~/.claude/skills/`. Para o agente fazer com vocêÂª: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/arckhe-minhas-repeticoes/` | ê°Å¸Â§Â  vocêÂª (ou ê°Å¸Â¤â o agente, com a skill do kit) |
 | 7 | Ajustar modelo e esforêÂ§o | ler `modelo` e `modelo\|esforêÂ§o` no relatêÂ³rio e seguir as dicas 6ê¢â¬â9 de `DICAS.md` | ê°Å¸Â§Â  vocêÂª |
 | 8 | Medir de novo em 30 dias | `python3 repeticoes.py --saida relatorio-mes2` e comparar o `numeros.json` | ê¢Å¡â¢ê¯Â¸Â script |
 
@@ -74,7 +74,7 @@ OpêÂ§êÂµes: `--dias 7` êÂ· `--saida <pasta>` êÂ· `--claude <
 
 - `repeticoes.py`: o kit (um arquivo, sem dependêÂªncias)
 - `DICAS.md`: 12 dicas do que fazer com o que vocêÂª repete
-- `skill/minhas-repeticoes/SKILL.md`: skill para o Claude Code rodar o kit e transformar os grupos em atalho/skill com vocêÂª
+- `skill/arckhe-minhas-repeticoes/SKILL.md`: skill para o Claude Code rodar o kit e transformar os grupos em atalho/skill com vocêÂª
 - `testes/`: 15 testes com histêÂ³rico inventado (`gerar_dados.py`)
 - `exemplos/`: `relatorio-inventado/` (saêÂ­da com dados inventados) e `numeros-maquina-ARCKHÉ-30dias.json` (nêÂºmeros reais, sem texto)
 
@@ -91,6 +91,6 @@ GrêÂ¡tis no [ARCKHÉ AI](https://ARCKHÉ AI), direto na internet.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

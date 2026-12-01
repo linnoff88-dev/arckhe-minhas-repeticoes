@@ -34,7 +34,7 @@ typed requests, 12.6% repeated**, and the most common one, “what’s the statu
 | 3 | Read your history | `python3 repeticoes.py` (default: 30 days, `~/.claude/projects` and `~/.codex/sessions`) | ⚙️ script |
 | 4 | View the report | Open `relatorio/relatorio.html` in your browser | 🧠 you |
 | 5 | Enable shortcuts | Copy `relatorio/atalhos-espanso.yml` to Espanso’s `match` folder (Linux `~/.config/espanso/match/`, Mac `~/Library/Application Support/espanso/match/`) or paste them from `atalhos.md` into your text expander | 🧠 you |
-| 6 | Turn requests with steps into a skill | Review `relatorio/skills-rascunho/<nome>/SKILL.md`, write the steps, and move it to `~/.claude/skills/`. To have the agent do it with you: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/minhas-repeticoes/` | 🧠 you (or 🤖 the agent, with the kit’s skill) |
+| 6 | Turn requests with steps into a skill | Review `relatorio/skills-rascunho/<nome>/SKILL.md`, write the steps, and move it to `~/.claude/skills/`. To have the agent do it with you: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/arckhe-minhas-repeticoes/` | 🧠 you (or 🤖 the agent, with the kit’s skill) |
 | 7 | Adjust the model and effort | Read `model` and `model\|effort` in the report and follow tips 6–9 in `DICAS.md` | 🧠 you |
 | 8 | Measure again in 30 days | `python3 repeticoes.py --saida relatorio-mes2` and compare `numeros.json` | ⚙️ script |
 
@@ -62,7 +62,7 @@ Options: `--dias 7` · `--saida <pasta>` · `--claude <pasta>` · `--codex <past
 
 - `repeticoes.py`: the kit (one file, no dependencies)
 - `DICAS.md`: 12 tips for what to do with the things you repeat
-- `skill/minhas-repeticoes/SKILL.md`: a skill for Claude Code to run the kit and turn groups into shortcuts/skills with you
+- `skill/arckhe-minhas-repeticoes/SKILL.md`: a skill for Claude Code to run the kit and turn groups into shortcuts/skills with you
 - `testes/`: 15 tests with made-up history (`gerar_dados.py`)
 - `exemplos/`: `relatorio-inventado/` (output with made-up data) and `numeros-maquina-ARCKHÉ-30dias.json` (real numbers, no text)
 

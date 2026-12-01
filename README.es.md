@@ -32,7 +32,7 @@ No te das cuenta de lo que repites porque cada vez parece la primera. En una má
 | 3 | Leer tu historial | `python3 repeticoes.py` (predeterminado: 30 días, `~/.claude/projects` y `~/.codex/sessions`) | ⚙️ script |
 | 4 | Ver el informe | abrir `relatorio/relatorio.html` en el navegador | 🧠 tú |
 | 5 | Activar los atajos | copiar `relatorio/atalhos-espanso.yml` a la carpeta `match` de Espanso (Linux `~/.config/espanso/match/`, Mac `~/Library/Application Support/espanso/match/`) o pegar el contenido de `atalhos.md` en tu expansor | 🧠 tú |
-| 6 | Convertir en skill lo que tenga pasos | revisar `relatorio/skills-rascunho/<nome>/SKILL.md`, escribir los pasos y moverlo a `~/.claude/skills/`. Para que el agente lo haga contigo: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/minhas-repeticoes/` | 🧠 tú (o 🤖 el agente, con la skill del kit) |
+| 6 | Convertir en skill lo que tenga pasos | revisar `relatorio/skills-rascunho/<nome>/SKILL.md`, escribir los pasos y moverlo a `~/.claude/skills/`. Para que el agente lo haga contigo: `mkdir -p ~/.claude/skills && cp -r skill/minhas-repeticoes ~/.claude/skills/ && cp repeticoes.py DICAS.md ~/.claude/skills/arckhe-minhas-repeticoes/` | 🧠 tú (o 🤖 el agente, con la skill del kit) |
 | 7 | Ajustar el modelo y el esfuerzo | leer `modelo` y `modelo\|esforço` en el informe y seguir los consejos 6–9 de `DICAS.md` | 🧠 tú |
 | 8 | Volver a medir en 30 días | `python3 repeticoes.py --saida relatorio-mes2` y comparar `numeros.json` | ⚙️ script |
 
@@ -64,7 +64,7 @@ Opciones: `--dias 7` · `--saida <pasta>` · `--claude <pasta>` · `--codex <pas
 
 - `repeticoes.py`: el kit (un archivo, sin dependencias)
 - `DICAS.md`: 12 consejos sobre qué hacer con lo que repites
-- `skill/minhas-repeticoes/SKILL.md`: skill para que Claude Code ejecute el kit y convierta los grupos en atajos/skills contigo
+- `skill/arckhe-minhas-repeticoes/SKILL.md`: skill para que Claude Code ejecute el kit y convierta los grupos en atajos/skills contigo
 - `testes/`: 15 pruebas con historial inventado (`gerar_dados.py`)
 - `exemplos/`: `relatorio-inventado/` (salida con datos inventados) y `numeros-maquina-ARCKHÉ-30dias.json` (números reales, sin texto)
 

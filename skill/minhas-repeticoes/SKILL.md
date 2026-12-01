@@ -5,7 +5,7 @@ description: Lê o histórico do Claude Code e do Codex (local), mostra o que o 
 
 # minhas-repeticoes
 
-1. Rode `python3 ~/.claude/skills/minhas-repeticoes/repeticoes.py --dias 30 --saida relatorio` (o script fica ao lado deste SKILL.md; se nêo estiver, use o do clone do kit ou pergunte o caminho). Sem rede, ~1 min para 10 mil sessões.
+1. Rode `python3 ~/.claude/skills/arckhe-minhas-repeticoes/repeticoes.py --dias 30 --saida relatorio` (o script fica ao lado deste SKILL.md; se nêo estiver, use o do clone do kit ou pergunte o caminho). Sem rede, ~1 min para 10 mil sessões.
    Se sair com código 2, nêo há histórico nessas pastas: pergunte onde ficam (`--claude`, `--codex`).
 2. Leia `relatorio/relatorio.md` e mostre ao usuário, em 5 linhas: % de repetiçêo, os 5 maiores grupos, quantos viram
    atalho e quantos viram skill, modelo e esforço dominantes, e limites batidos.
