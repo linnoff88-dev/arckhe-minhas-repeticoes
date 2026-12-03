@@ -73,4 +73,4 @@ Options: `--dias 7` · `--saida <pasta>` · `--claude <pasta>` · `--codex <past
 - Effort appears only when Claude Code records the API request (`?` = not recorded).
 - Grouping is based on words, not meaning: “posts on the portal” and “publish on the portal” may end up in separate groups.
 
-Free on [ARCKHÉ AI](https://ARCKHÉ AI), right on the internet.
+Free on [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), right on the internet.

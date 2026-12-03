@@ -76,4 +76,4 @@ Opciones: `--dias 7` · `--saida <pasta>` · `--claude <pasta>` · `--codex <pas
 - El esfuerzo solo aparece cuando Claude Code registra la solicitud de API (`?` = sin registro).
 - La agrupación se basa en palabras, no en el significado: «posta no portal» y «publique no portal» pueden quedar separados.
 
-Gratis en [ARCKHÉ AI](https://ARCKHÉ AI), directamente en internet.
+Gratis en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), directamente en internet.
