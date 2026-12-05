@@ -1,60 +1,32 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minhas repetições</title><style>
-:root{--f:#0a0a14;--c:#16161d;--t:#f4f4f5;--m:#a1a1aa;--a:#6C67BD}
-body{margin:0;background:var(--f);color:var(--t);font:16px/1.5 system-ui,sans-serif}
-main{max-width:900px;margin:auto;padding:24px 16px} h1,h2{font-family:Sora,system-ui} h1{font-size:28px}
-.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.k div{background:var(--c);border-radius:12px;padding:16px} .k b{display:block;font-size:34px;color:var(--a)}
-.b{display:grid;grid-template-columns:minmax(120px,34%) 1fr 60px;gap:8px;align-items:center;margin:6px 0}
-.r{color:var(--m);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.t{background:#222;border-radius:6px;height:14px;overflow:hidden} .t i{display:block;height:100%}
-.pie{width:160px;height:160px;border-radius:50%;background:conic-gradient(var(--a) 0 94.7%,#2a2a33 94.7% 100%)}
-li{margin:8px 0} em{font-style:normal;font-size:12px;padding:2px 6px;border-radius:6px;background:#333}
-em.atalho{background:#6C67BD} em.checagem{background:#166534} em.skill{background:#1e3a8a} .m{color:var(--m)}
-
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style><main>
-<h1>Você repete 94.7% do que digita</h1>
-<p class="m">Últimos 100000 dias · 19 pedidos seus · 4 sessões lidas · gerado local por minhas-repeticoes 1.0.0</p>
-<div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><div class="pie"></div>
-<div class="k" style="flex:1"><div><b>5</b>grupos repetidos</div><div><b>1</b>viram atalho</div>
-<div><b>1</b>viram skill</div><div><b>1</b>checagens (pedem aviso de fim)</div><div><b>94.7%</b>só nos 10 maiores</div></div></div>
-<h2>O que mais se repete</h2><ol><li><b>5×</b> <em class='checagem'>checagem</em> qual situacao</li><li><b>4×</b> <em class='atalho'>atalho</em> publica no portal</li><li><b>3×</b> <em class='resposta'>resposta</em> sim</li><li><b>3×</b> <em class='ja-e-atalho'>ja-e-atalho</em> /prime</li><li><b>3×</b> <em class='skill'>skill</em> crie o repo deste conteúdo, escreva o README com o processo do início ao fim, rode os testes, faça o guia em três idiomas, publique no portal e me avise no fina…</li></ol>
-<h2>Para qual modelo vêo os seus pedidos</h2><div class="b"><span class="r">claude-opus-5-5</span><span class="t"><i style="width:100.0%;background:#6C67BD"></i></span><b>15</b></div>
-<div class="b"><span class="r">claude-fable-5-2</span><span class="t"><i style="width:20.0%;background:#6C67BD"></i></span><b>3</b></div>
-<div class="b"><span class="r">gpt-6-astra</span><span class="t"><i style="width:6.7%;background:#6C67BD"></i></span><b>1</b></div>
-<h2>Modelo | esforço</h2><div class="b"><span class="r">claude-opus-5-5|high</span><span class="t"><i style="width:100.0%;background:#60a5fa"></i></span><b>15</b></div>
-<div class="b"><span class="r">claude-fable-5-2|xhigh</span><span class="t"><i style="width:20.0%;background:#60a5fa"></i></span><b>3</b></div>
-<div class="b"><span class="r">gpt-6-astra|high</span><span class="t"><i style="width:6.7%;background:#60a5fa"></i></span><b>1</b></div>
-<h2>Limite batido</h2><div class="b"><span class="r">session</span><span class="t"><i style="width:100.0%;background:#f87171"></i></span><b>1</b></div>
-<div class="b"><span class="r">weekly</span><span class="t"><i style="width:100.0%;background:#f87171"></i></span><b>1</b></div>
-<div class="b"><span class="r">codex</span><span class="t"><i style="width:100.0%;background:#f87171"></i></span><b>1</b></div>
-<h2>Turnos de mais de 10 minutos</h2><div class="b"><span class="r">claude-fable-5-2</span><span class="t"><i style="width:100.0%;background:#a78bfa"></i></span><b>3</b></div>
-<p class="m">Atalhos prontos em atalhos.md · rascunhos de skill em skills-rascunho/ · só números em numeros.json</p>
-</main></html>
+<script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"> <title>Minhas repetições</title><style>:root{--f:#0a0a14;--c:#16161d;--t:#f4f4f5;--m:#a1a1aa;--a:#6C67BD}body{margin:0;background:var(--f);color:var(--t);font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 16px}h1,h2{font-family:Sora,system-ui}h1{font-size:28px}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.k div{background:var(--c);border-radius:12px;padding:16px}.k b{display:block;font-size:34px;color:var(--a)}.b{display:grid;grid-template-columns:minmax(120px,34%) 1fr 60px;gap:8px;align-items:center;margin:6px 0}.r{color:var(--m);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.t{background:#222;border-radius:6px;height:14px;overflow:hidden}.t i{display:block;height:100%}.pie{width:160px;height:160px;border-radius:50%;background:conic-gradient(var(--a) 0 94.7%,#2a2a33 94.7% 100%)}li{margin:8px 0}em{font-style:normal;font-size:12px;padding:2px 6px;border-radius:6px;background:#333}em.atalho{background:#6c67bd}em.checagem{background:#166534}em.skill{background:#1e3a8a}.m{color:var(--m)}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><main> <h1>Você repete 94.7% do que digita</h1> <p class="m">Últimos 100000 dias · 19 pedidos seus · 4 sessões lidas · gerado local por minhas-repeticoes 1.0.0</p> <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><div class="pie"></div> <div class="k" style="flex:1"><div><b>5</b>grupos repetidos</div><div><b>1</b>viram atalho</div> <div><b>1</b>viram skill</div><div><b>1</b>checagens (pedem aviso de fim)</div><div><b>94.7%</b>só nos 10 maiores</div></div></div> <h2>O que mais se repete</h2><ol><li><b>5×</b> <em class="checagem">checagem</em> qual situacao</li><li><b>4×</b> <em class="atalho">atalho</em> publica no portal</li><li><b>3×</b> <em class="resposta">resposta</em> sim</li><li><b>3×</b> <em class="ja-e-atalho">ja-e-atalho</em> /prime</li><li><b>3×</b> <em class="skill">skill</em> crie o repo deste conteúdo, escreva o README com o processo do início ao fim, rode os testes, faça o guia em três idiomas, publique no portal e me avise no fina…</li></ol> <h2>Para qual modelo vão os seus pedidos</h2><div class="b"><span class="r">claude-opus-5-5</span><span class="t"><i style="width:100%;background:#6c67bd"></i></span><b>15</b></div> <div class="b"><span class="r">claude-fable-5-2</span><span class="t"><i style="width:20%;background:#6c67bd"></i></span><b>3</b></div> <div class="b"><span class="r">gpt-6-astra</span><span class="t"><i style="width:6.7%;background:#6c67bd"></i></span><b>1</b></div> <h2>Modelo | esforço</h2><div class="b"><span class="r">claude-opus-5-5|high</span><span class="t"><i style="width:100%;background:#60a5fa"></i></span><b>15</b></div> <div class="b"><span class="r">claude-fable-5-2|xhigh</span><span class="t"><i style="width:20%;background:#60a5fa"></i></span><b>3</b></div> <div class="b"><span class="r">gpt-6-astra|high</span><span class="t"><i style="width:6.7%;background:#60a5fa"></i></span><b>1</b></div> <h2>Limite batido</h2><div class="b"><span class="r">session</span><span class="t"><i style="width:100%;background:#f87171"></i></span><b>1</b></div> <div class="b"><span class="r">weekly</span><span class="t"><i style="width:100%;background:#f87171"></i></span><b>1</b></div> <div class="b"><span class="r">codex</span><span class="t"><i style="width:100%;background:#f87171"></i></span><b>1</b></div> <h2>Turnos de mais de 10 minutos</h2><div class="b"><span class="r">claude-fable-5-2</span><span class="t"><i style="width:100%;background:#a78bfa"></i></span><b>3</b></div> <p class="m">Atalhos prontos em atalhos.md · rascunhos de skill em skills-rascunho/ · só números em numeros.json</p> </main></html>

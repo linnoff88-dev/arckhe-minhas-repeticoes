@@ -1,6 +1,6 @@
 # Minhas repetições
 
-[![Minhas repetições](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/es/)
+[![Minhas repetições](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/)](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
