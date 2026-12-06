@@ -80,4 +80,4 @@ Opções: `--dias 7` · `--saida <pasta>` · `--claude <pasta>` · `--codex <pas
 - Esforço só aparece quando o Claude Code grava o pedido de API (`?` = sem registro).
 - O agrupamento é por palavras, não por sentido: "posta no portal" e "publique no portal" podem ficar separados.
 
-Grátis no [https://linnoff88-dev.github.io/arckhe-minhas-repeticoes](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/index.html), direto na internet.
+Grátis no [https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/](https://linnoff88-dev.github.io/arckhe-minhas-repeticoes/guia/index.html), direto na internet.
